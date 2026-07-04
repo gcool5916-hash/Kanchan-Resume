@@ -1,0 +1,399 @@
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    background:#020617;
+    color:white;
+    position:relative;
+    padding:40px 20px;
+}
+
+.right-section ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:0.3s ease;
+}
+
+.right-section ul li a:hover{
+
+    color:green;
+
+    text-shadow:0 1px 2px #0be80b;
+
+    padding-left:4px;
+}
+
+/* ================= BACKGROUND ================= */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(circle at top left,#06b6d4,#020617 40%),
+    radial-gradient(circle at bottom right,#7c3aed,#020617 40%);
+
+    filter:blur(20px);
+    z-index:-2;
+}
+
+/* ================= GLASS CONTAINER ================= */
+
+.resume-container{
+
+    width:210mm;
+    min-height:297mm;
+    max-width:210mm;
+
+    margin:10px auto;
+
+    display:flex;
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    background:#0f172a;
+
+    border:2px solid rgba(0,255,255,.25);
+
+}
+
+/*    box-shadow:*/
+/*    0 0 25px rgba(0,255,255,0.15),*/
+/*    inset 0 0 20px rgba(255,255,255,0.03);*/
+
+
+
+.download-btn{
+    position:fixed;
+    top:20px;
+    right:20px;
+    z-index:9999;
+}
+
+@media print{
+
+    .download-btn{
+        display:none;
+    }
+
+}
+
+/* ================= LEFT ================= */
+
+.left-section{
+
+    width:33%;
+
+    padding:35px 28px;
+
+    background:#1e293b;
+
+    border-right:1px solid rgba(255,255,255,0.08);
+
+    color:white;
+}
+
+/* ================= PROFILE ================= */
+
+.profile{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.profile-img{
+
+    width:170px;
+    height:190px;
+
+    border-radius:18px;
+
+    object-fit:cover;
+
+    border:4px solid cyan;
+
+    /*box-shadow:*/
+    /*0 0 10px #00e5ff,*/
+    /*0 0 20px rgba(0,229,255,.4);*/
+}
+
+.profile h3{
+    margin-top:15px;
+    color:#67e8f9 !important;
+    font-size:20px;
+}
+
+/* ================= LEFT CONTENT ================= */
+
+.left-section h4{
+
+    margin-top:24px;
+    margin-bottom:10px;
+
+    color:#67e8f9;
+
+    font-size:16px;
+
+    border-bottom:1px solid rgba(255,255,255,0.15);
+
+    padding-bottom:8px;
+}
+
+.left-section p,
+.left-section li{
+
+    font-size:15px;
+
+    line-height:1.8;
+
+    color:#d1d5db;
+}
+
+.left-section ul{
+    padding-left:18px;
+}
+
+/* ================= RIGHT ================= */
+
+.right-section{
+
+     width:67%;
+
+    padding:35px;
+
+    color:white;
+
+    background:#111827;
+
+}
+
+/* ================= TITLES ================= */
+
+.right-section h2{
+
+    font-size:22px;
+
+    margin-bottom:12px;
+    margin-top:24px;
+
+    color:#67e8f9;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+/* ================= TEXT ================= */
+
+.right-section p,
+.right-section li{
+
+    font-size:15px;
+
+    line-height:1.8;
+
+    color:#d1d5db;
+}
+
+.right-section ul{
+    padding-left:20px;
+}
+
+/* ================= ICONS ================= */
+
+.bi{
+    color:#38bdf8;
+}
+
+/* ================= DOWNLOAD BUTTON ================= */
+
+.download-btn{
+
+    position:fixed;
+
+    top:15px;
+    right:15px;
+
+
+    padding:12px 28px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(10px);
+
+    color:white;
+
+    font-size:15px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.4s ease;
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    overflow:hidden;
+
+    z-index:999;
+}
+
+.download-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        135deg,
+        #9dcfe7,
+        #09b1fa,
+        #9dcfe7
+    );
+
+    opacity:0;
+
+    transition:0.5s ease;
+
+    z-index:-1;
+}
+
+.download-btn:hover::before{
+    opacity:1;
+}
+
+.download-btn:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+    box-shadow:
+    0 0 18px rgba(0,245,255,0.35),
+    0 0 35px rgba(255,0,200,0.20);
+}
+
+/* ================= SCROLLBAR ================= */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#06b6d4;
+    border-radius:20px;
+}
+
+/* ===== Links  ===== */
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.links a:hover {
+    color: #00d4ff;
+    text-shadow: 0 0 5px rgba(0, 212, 255, 0.5);
+}
+
+/* ===== Portfolio link  ===== */
+
+.links a,
+.right-section a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.right-section a {
+    display: inline-block;
+}
+
+.links a:hover,
+.right-section a:hover {
+    color: #00d4ff;
+    text-decoration: none;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .resume-container{
+        flex-direction:column;
+    }
+
+    .left-section,
+    .right-section{
+        width:100%;
+    }
+
+    .download-btn{
+        top:15px;
+        right:15px;
+    }
+}
+
+/* ================= PDF PRINT ================= */
+
+@media print{
+
+    body{
+        background:white;
+        padding:0;
+    }
+
+    body::before{
+        display:none;
+    }
+
+    .download-btn{
+        display:none;
+    }
+
+    .resume-container{
+
+        border:none;
+
+        box-shadow:none;
+
+        background:white;
+    }
+
+    .left-section{
+        background:#6190E8;
+        color:white;
+    }
+
+    .right-section{
+        color:black;
+    }
+
+    .right-section p,
+    .right-section li{
+        color:#222;
+    }
+}

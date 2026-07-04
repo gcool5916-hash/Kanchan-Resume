@@ -1,0 +1,487 @@
+{% load static %}
+<html lang="en">
+<head>
+
+    <!-- ================= META ================= -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Kanchan Yadav - Passionate Web Developer skilled in Python, Django, HTML, CSS, JavaScript and Bootstrap. Explore my projects, skills and professional resume.">
+
+    <meta name="keywords"
+          content="Kanchan Yadav, Web Developer, Django Developer, Python Developer, Frontend Developer, HTML, CSS, JavaScript, Bootstrap, Portfolio, Resume">
+
+    <meta name="author"
+          content="Kanchan Yadav">
+
+    <meta name="robots"
+          content="index, follow">
+
+    <meta name="theme-color"
+          content="#020617">
+
+    <!-- ================= OPEN GRAPH ================= -->
+
+    <meta property="og:title"
+          content="Kanchan Yadav | Web Developer Resume">
+
+    <meta property="og:description"
+          content="Official Resume and Portfolio of Kanchan Yadav - Python & Django Web Developer.">
+
+    <meta property="og:type"
+          content="website">
+
+    <meta property="og:url"
+          content="https://yourportfolio.com">
+
+    <meta property="og:image"
+          content="/static/front_pic.jpeg">
+
+    <meta property="og:site_name"
+          content="Kanchan Portfolio">
+
+    <meta property="og:locale"
+          content="en_US">
+
+    <!-- ================= TWITTER ================= -->
+
+    <meta name="twitter:card"
+          content="summary_large_image">
+
+    <meta name="twitter:title"
+          content="Kanchan Yadav | Web Developer Resume">
+
+    <meta name="twitter:description"
+          content="Passionate Django and Frontend Developer Portfolio Resume.">
+
+    <meta name="twitter:image"
+          content="/static/front_pic.jpeg">
+
+    <!-- ================= TITLE ================= -->
+
+    <title>
+        Kanchan Yadav | Resume
+    </title>
+
+    <!-- ================= FAVICON ================= -->
+
+    <link rel="icon"
+          href="/static/favicon image.png">
+
+    <!-- ================= BOOTSTRAP ================= -->
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <!-- ================= ICONS ================= -->
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- ================= CSS ================= -->
+
+    <link rel="stylesheet" href="{% static 'css/downloadcv.css' %}">
+
+</head>
+
+<body>
+
+<!-- ================= DOWNLOAD BUTTON ================= -->
+
+<button class="download-btn"
+        onclick="downloadPDF()">
+
+    Download PDF
+
+</button>
+
+<!-- ================= RESUME ================= -->
+
+<div class="resume-container">
+
+    <!-- ================= LEFT SECTION ================= -->
+
+    <div class="left-section text-white">
+
+        <!-- PROFILE -->
+
+        <div class="profile text-center">
+
+            <img src="{% static 'Kanchan image.jpeg' %}"
+                 alt="Kanchan Yadav Profile Picture"
+                 class="profile-img">
+
+            <h3>
+                Web Developer
+            </h3>
+
+        </div>
+
+        <hr>
+
+        <!-- CONTACT -->
+
+        <h4>
+            <i class="bi bi-telephone-fill"></i>
+            Contact Me
+        </h4>
+
+        <p>
+
+            📞 7974590249
+
+            <br>
+
+            📧 chotiladkiho@gmail.com
+
+            <br>
+
+            📍 Bhilai, Chhattisgarh, India
+
+        </p>
+
+        <!-- PERSONAL INFORMATION -->
+
+        <h4>
+            <i class="bi bi-file-person-fill"></i>
+            Personal Information
+        </h4>
+
+        <p>
+
+            Name : Kanchan Yadav
+
+            <br>
+
+            State : Chhattisgarh
+
+            <br>
+
+            City : Bhilai
+
+            <br>
+
+            Country : India
+
+        </p>
+
+        <!-- LINKS -->
+
+        <h4>
+            <i class="bi bi-link-45deg"></i>
+            Links
+        </h4>
+
+        <p class="links">
+
+            <a href="https://github.com/yourusername"
+               target="_blank">
+
+                <i class="bi bi-github"></i>
+
+                GitHub
+
+            </a>
+
+            <br>
+
+            <a href="https://linkedin.com/in/yourname"
+               target="_blank">
+
+                <i class="bi bi-linkedin"></i>
+
+                LinkedIn
+
+            </a>
+
+        </p>
+
+        <!-- PERSONAL SKILLS -->
+
+        <h4>
+            <i class="bi bi-person-hearts"></i>
+            Personal Skills
+        </h4>
+
+        <ul>
+
+            <li>Communication</li>
+
+            <li>Teamwork</li>
+
+            <li>Problem Solving</li>
+
+            <li>Positive Attitude</li>
+
+            <li>Creativity</li>
+
+        </ul>
+
+        <!-- LANGUAGES -->
+
+        <h4>
+            <i class="bi bi-translate"></i>
+            Languages
+        </h4>
+
+        <ul>
+
+            <li>Hindi</li>
+
+        </ul>
+
+        <!-- HOBBIES -->
+
+        <h4>
+            <i class="bi bi-palette"></i>
+            Hobbies
+        </h4>
+
+        <ul>
+
+            <li>Painting</li>
+
+            <li>Bouquet</li>
+
+            <li>Travelling</li>
+
+        </ul>
+
+    </div>
+
+    <!-- ================= RIGHT SECTION ================= -->
+
+    <div class="right-section">
+
+        <!-- CAREER OBJECTIVE -->
+
+        <h2>
+            <i class="bi bi-bullseye"></i>
+            Career Objective
+        </h2>
+
+        <p>
+
+            To obtain a challenging position as a
+            Web Developer where I can apply my
+            frontend and backend development skills,
+            improve my technical knowledge, and
+            contribute to innovative projects.
+
+        </p>
+
+        <!-- CERTIFICATIONS -->
+
+        <h2>
+            <i class="bi bi-mortarboard-fill"></i>
+            Certifications
+        </h2>
+
+        <ul>
+            <li>
+                    <a href="{% static 'certificates/full stack web development certificate.pdf' %}" target="_blank">
+
+                        Advanced Full Stack Web Development –
+                        Django Based Web Applications
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="{% static 'certificates/MERN full stack certificate.pdf' %}" target="_blank">
+
+                        MERN Stack Professional Training –
+                        React & Node.js Development
+
+                    </a>
+                </li>
+
+        </ul>
+
+          <!--  NEW PORTFOLIO SECTION -->
+        <h2><i class="bi bi-globe2"></i> Portfolio</h2>
+        <ul>
+            <li>
+                <a href="https://teamsync.pythonanywhere.com" target="_blank">
+                    TeamSync Project
+                </a>
+                <p>
+                    Built a responsive web application using
+                    HTML, CSS, JavaScript, and Django with
+                    interactive UI and backend functionality.
+                </p>
+            </li>
+
+            <li>
+                <a href="#" target="_blank">
+                    More Projects Coming Soon
+                </a>
+            </li>
+        </ul>
+
+
+        <!-- PROJECTS -->
+
+<!--        <h2>-->
+<!--            <i class="bi bi-code-slash"></i>-->
+<!--            Projects-->
+<!--        </h2>-->
+
+<!--        <ul>-->
+
+<!--            <li>-->
+
+<!--                <strong>-->
+<!--                    3D Portfolio Website-->
+<!--                </strong>-->
+
+<!--                <br>-->
+
+<!--                Developed a responsive animated-->
+<!--                portfolio website using Django,-->
+<!--                HTML, CSS and JavaScript.-->
+
+<!--            </li>-->
+
+<!--            <br>-->
+
+<!--            <li>-->
+
+<!--                <strong>-->
+<!--                    Resume Download System-->
+<!--                </strong>-->
+
+<!--                <br>-->
+
+<!--                Created downloadable PDF resume-->
+<!--                functionality using html2pdf.js.-->
+
+<!--            </li>-->
+
+<!--        </ul>-->
+
+        <!-- TECHNICAL SKILLS -->
+
+        <h2>
+            <i class="bi bi-tools"></i>
+            Technical Skills
+        </h2>
+
+        <ul>
+
+            <li>
+                <b>Frontend:</b>
+                HTML, CSS, JavaScript, Bootstrap
+            </li>
+
+            <li>
+                <b>Backend:</b>
+                Python, Django
+            </li>
+
+            <li>
+                <b>Database:</b>
+                SQLite
+            </li>
+
+            <li>
+                <b>Tools:</b>
+                VS Code, PyCharm
+            </li>
+
+            <li>
+                <b>Version Control:</b>
+                Git, GitHub
+            </li>
+
+        </ul>
+
+        <!-- EDUCATION -->
+
+        <div class="pdf-section">
+            <h2>
+            <i class="bi bi-journal-bookmark-fill"></i>
+            Education
+        </h2>
+
+        <ul>
+
+            <li>
+
+                <strong>
+                    Bachelor of Computer Application (BCA)
+                </strong>
+                <br>
+
+                Completed : I currently study
+
+            </li>
+
+            <br>
+
+            <li>
+
+                <strong>
+                    Nirmala Rani Vidyalaya School (10th Grade)
+                </strong>
+
+                <br>
+
+                Completed : October 2020
+
+            </li>
+
+            <br>
+
+            <li>
+
+                <strong>
+                    Shiv Public High Sec. School (12th Grade)
+                </strong>
+
+                <br>
+
+                Completed : July 2022
+
+            </li>
+
+        </ul>
+        </div>
+
+        <!-- ABOUT -->
+
+        <h2>
+            <i class="bi bi-file-person-fill"></i>
+            About Me
+        </h2>
+
+        <p>
+
+            Passionate Web Developer skilled in
+            Python, Django, HTML, CSS, JavaScript,
+            and Bootstrap.
+
+            Focused on building responsive and
+            user-friendly web applications with
+            clean UI and efficient backend logic.
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ================= HTML2PDF ================= -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<!-- ================= JS ================= -->
+
+<script src="{% static 'js/downloadcv.js' %}"></script>
+
+</body>
+</html>

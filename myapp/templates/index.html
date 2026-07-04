@@ -1,0 +1,348 @@
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Kanchan Resume</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+<!-- BACKGROUND -->
+<div class="bg"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="{% static 'front_pic.jpeg' %}"
+                         alt="profile"
+                         class="profile">
+    </div>
+
+    <div class="nav-links">
+
+        <button type="button" onclick="rotateCube('front')">Home</button>
+
+        <button type="button" onclick="rotateCube('back')">About</button>
+
+        <button type="button" onclick="rotateCube('right')">Services</button>
+
+        <button type="button" onclick="rotateCube('left')">Contact</button>
+
+    </div>
+
+</nav>
+
+<!-- MAIN -->
+<div class="main">
+
+    <div class="scene">
+
+        <div class="cube" id="cube">
+
+            <!-- FRONT -->
+            <div class="face front">
+
+                <div class="content home-content">
+
+                    <img src="{% static 'my_img.jpeg' %}"
+                         alt="profile"
+                         class="profile">
+
+                    <h4 class="hello">Hi, I'm</h4>
+
+                    <h1 class="name">Kanchan Yadav</h1>
+
+                    <h2 class="typing">
+                        <span id="typingText"></span>
+                    </h2>
+
+                    <p class="description">
+                        I build modern, responsive and interactive websites
+                        using HTML, CSS, JavaScript and modern frameworks.
+                    </p>
+
+                    <div class="btn-group">
+
+                       <a href="{% url 'downloadcv' %}">
+<!--                            <button type="button" style="background:transparent">-->
+                                Download CV
+<!--                            </button>-->
+                        </a>
+
+                        <button type="button" onclick="rotateCube('back')">
+                            Explore Resume
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- BACK -->
+            <div class="face back">
+
+                <div class="content about-content">
+
+                    <!-- TITLE -->
+                    <div class="about-title">
+
+                        <h1>About Me</h1>
+
+                        <h4>
+                            I'm <span id="aboutTyping"></span>
+                        </h4>
+
+                    </div>
+
+                    <!-- BODY -->
+                    <div class="about-main">
+
+                        <!-- LEFT -->
+                        <div class="about-left">
+
+                            <p class="description">
+                                I am a dedicated fresher Web Developer with practical knowledge of front-end and basic back-end development.
+
+                                I have built multiple projects using HTML, CSS, and JavaScript, focusing on responsive design and user experience.
+
+                                I am a quick learner, problem solver, and highly enthusiastic about starting my career in web development.
+                            </p>
+
+                            <div class="about-info">
+
+                                <p><span>Name:</span> Kanchan Yadav</p>
+                                <p><span>Age:</span> 21</p>
+                                <p><span>Experience:</span> Fresher</p>
+                                <p><span>Language:</span> Hindi / English</p>
+                                <p><span>Email:</span> chotiladkiho@gmail.com</p>
+                                <p><span>Phone:</span>91+ 7974590249</p>
+                                <p><span>City:</span> India</p>
+                                <p><span>Freelance:</span> Available</p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- RIGHT -->
+                        <div class="about-right">
+
+                            <h3>Skills</h3>
+
+                            <div class="skills-box">
+
+                                <div class="skill">
+                                    <span>HTML</span>
+                                    <div class="bar"><div class="fill html"></div></div>
+                                </div>
+
+                                <div class="skill">
+                                    <span>CSS</span>
+                                    <div class="bar"><div class="fill css"></div></div>
+                                </div>
+
+                                <div class="skill">
+                                    <span>JS</span>
+                                    <div class="bar"><div class="fill js"></div></div>
+                                </div>
+
+                                <div class="skill">
+                                    <span>React</span>
+                                    <div class="bar"><div class="fill react"></div></div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- BUTTONS -->
+                    <div class="btn-group">
+
+                        <button type="button" onclick="rotateCube('right')">
+                            Service
+                        </button>
+
+                        <button type="button" onclick="rotateCube('left')">
+                            Contact Me
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT -->
+            <div class="face right">
+
+                <div class="services-container">
+
+                    <h1 class="service-heading">Services</h1>
+
+                    <div class="services-grid">
+
+                        <div class="service-card">
+                            <div class="service-icon">🎨</div>
+                            <h3>Web Design</h3>
+                            <p>I create modern and responsive website designs.</p>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">🌐</div>
+                            <h3>Web Development</h3>
+                            <p>Professional frontend and backend development.</p>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">🔍</div>
+                            <h3>SEO</h3>
+                            <p>Improve website ranking and visibility.</p>
+                        </div>
+
+                        <div class="service-card">
+                            <div class="service-icon">🖌️</div>
+                            <h3>Graphic Design</h3>
+                            <p>Creative UI and graphic design solutions.</p>
+                        </div>
+
+                    </div>
+
+                    <!-- FIXED BUTTON POSITION -->
+                    <div class="btn-group">
+
+<!--                        <button type="button" onclick="rotateCube('back')">-->
+<!--                            About-->
+<!--                        </button>-->
+
+                        <button type="button" onclick="rotateCube('left')">
+                            Contact
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- LEFT -->
+            <div class="face left">
+
+                <div class="contact-section">
+
+                    <!-- LEFT SIDE -->
+                    <div class="contact-left">
+
+                        <h1 class="contact-heading">Contact Me</h1>
+
+                        <div class="contact-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <div>
+                                <h4>Mobile No.</h4>
+                                <p>91+ 7974590249</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p> Earth</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>chotiladkiho@gmail.com</p>
+                            </div>
+                        </div>
+
+<!--                        <div class="contact-item">-->
+<!--                            <i class="bi bi-globe"></i>-->
+<!--                            <div>-->
+<!--                                <h4>Website</h4>-->
+<!--                                <p>www.abc123.com</p>-->
+<!--                            </div>-->
+<!--                        </div>-->
+
+                    </div>
+
+                    <!-- RIGHT SIDE -->
+                    <div class="contact-right">
+
+                        <div class="contact-top">
+
+                            <h2>Send Me A Message</h2>
+
+                            <div class="social-links">
+                                <i class="bi bi-github"></i>
+                                <i class="bi bi-instagram"></i>
+                                <i class="bi bi-twitter-x"></i>
+                                <i class="bi bi-facebook"></i>
+                            </div>
+
+                        </div>
+
+                        <form method="POST" onsubmit="return stopRotateOnSubmit()">
+
+                            {% csrf_token %}
+
+                            <div class="input-row">
+
+                                <input type="text" name="name" placeholder="Name" required>
+
+                                <input type="email" name="email" placeholder="Email" required>
+
+                            </div>
+
+                            <textarea name="message"
+                                      placeholder="Type your Message Here..."
+                                      required></textarea>
+
+                            <div class="btn-group">
+
+                                <button type="submit">Send</button>
+
+                                <button type="button" onclick="rotateCube('front')">
+                                    Back Home
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{% if messages %}
+  <div class="popup-container">
+    {% for message in messages %}
+      <div class="popup {{ message.tags }}">
+        {{ message }}
+      </div>
+    {% endfor %}
+  </div>
+{% endif %}
+
+<script src="{% static 'js/script.js' %}"></script>
+
+
+</body>
+</html>
